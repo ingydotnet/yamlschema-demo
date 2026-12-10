@@ -39,12 +39,15 @@ same implementation as the CLI examples below.
 
 ## Install ysd
 
-In Bash or Zsh, run:
+Install with [in-1](https://in-1.cc) in Bash or Zsh:
 
 ```bash
-source <(curl -sL yamlschema.org/install)
+source <(curl -sL in-1.cc) yamlschema
 ysd --version
 ```
+
+The `yamlschema` package provides the `ysd` command.
+Add `--tmp` for a temporary installation, as in the k0s example below.
 
 Run the following examples from this repository's directory.
 
