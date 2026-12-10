@@ -18,6 +18,25 @@ YAMLSchema uses compact type expressions such as `+Str` and `+Int32`,
 while retaining descriptions, constraints, and other schema metadata.
 The conversions and roundtrip checks below were verified with `ysd` 0.2.0.
 
+## Try it in your browser
+
+Open the [interactive k0s demo](https://yamlschema.org/demo/k0s/) to explore
+the schema, edit either representation, and check roundtrips without
+installing anything.
+
+The converter is written in [YAMLScript](https://yamlscript.org).
+[Gloat](https://gloathub.org) compiles the
+[same YAMLScript converter source][converter-source] to Go code.
+The Go toolchain then compiles that code into native `ysd` executables for
+different operating systems and architectures, or into the WebAssembly
+(Wasm) module that powers the yamlschema.org demo runner.
+Go provides the portability that lets the same YAMLScript implementation
+run across those platforms, including in a browser.
+The browser runs the conversion and roundtrip logic locally, using the
+same implementation as the CLI examples below.
+
+[converter-source]: https://github.com/yaml/yamlschema/blob/main/lib/ysd/core.ys
+
 ## Install ysd
 
 In Bash or Zsh, run:
