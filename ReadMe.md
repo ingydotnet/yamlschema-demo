@@ -42,12 +42,12 @@ same implementation as the CLI examples below.
 Install with [in-1](https://in-1.cc) in Bash or Zsh:
 
 ```bash
-source <(curl -sL in-1.cc) yamlschema
+source <(curl -sL in-1.cc) yamlschema --tmp
 ysd --version
 ```
 
 The `yamlschema` package provides the `ysd` command.
-Add `--tmp` for a temporary installation, as in the k0s example below.
+The `--tmp` flag makes this a temporary installation.
 
 Run the following examples from this repository's directory.
 
